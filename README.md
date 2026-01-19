@@ -1,5 +1,5 @@
 <h1 align="center">
-  Hi 👋, I'm M.A.A. Wadut Chowdhury
+  M.A.A. Wadut Chowdhury
 </h1>
 
 <p align="center">
@@ -81,7 +81,8 @@
 <p align="center">
   <!-- HormoFlow -->
   <a href="https://hormoflow.com" target="_blank">
-    <img src="https://i.ibb.co/7z3dX0L/hormoflow-preview.jpg" alt="HormoFlow" width="200" />
+    <img src="https://i.ibb.co.com/zTyfh33M/New-Project.jpg" alt="HormoFlow" width="200" />
+  
   </a>
  
 
