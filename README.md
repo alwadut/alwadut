@@ -80,7 +80,7 @@
 
 <p align="center">
   <!-- HormoFlow -->
-  <a href="https://hormoflow.com" target="_blank">
+  <a href="https://hormoflow.com" >
     <img src="https://i.ibb.co.com/zTyfh33M/New-Project.jpg" alt="HormoFlow" width="200" />
   
   </a>
